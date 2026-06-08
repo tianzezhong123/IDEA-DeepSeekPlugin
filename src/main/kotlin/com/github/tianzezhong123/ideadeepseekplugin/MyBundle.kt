@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.tianzezhong123.ideadeepseekplugin
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
